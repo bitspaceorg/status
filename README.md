@@ -1,4 +1,4 @@
-bitspace status
+## bitspace status
 
 A tiny, read‑only status board for Bitspace projects and tools.
 
